@@ -70,28 +70,3 @@ srchbtn.addEventListener("click", () => {
     }
 });
 
-/////////////////////////// OLDER VERSION OF API //////////
-//  const xhr = new XMLHttpRequest();
-//   const api = 'https://api.github.com/users/agarwalvardan170-collab';
-//   xhr.open("GET",api,true);
-//   console.log("hii 1");
-//   xhr.onreadystatechange = function(){
-//     console.log(xhr.readyState);
-//      console.log("hii 2");
-//     if(xhr.readyState===4){
-//       const data = JSON.parse(this.responseText);
-//       console.log(data);
-//       const div = document.querySelector("div");
-//       div.innerText = `
-//           Name: ${data.name}
-//           Followers: ${data.followers}
-//           Profile URL: ${data.html_url}
-//         `;
-// const img = document.createElement("img");
-// img.src=data.avatar_url;
-// img.alt=data.name;
-// img.style.width = "150px";
-// img.style.height="150px";
-// div.appendChild(img);
-// }}
-//   xhr.send();
